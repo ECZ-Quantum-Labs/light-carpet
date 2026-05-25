@@ -100,3 +100,57 @@ This structure ensures clean separation between simulations, documentation, anal
 - This repository is a **high‑level overview only**.
 - No sensitive parameters, source code, or fabrication details are included.
 - All rights reserved © 2026, Araz Mehdi (ECZ Quantum Labs).
+## Architecture Overview
+
+Light Carpet is built as a hybrid **photonic–mechanical computing architecture**.  
+The system integrates optical logic, nanoscale mechanical motion, and multi‑layer stacking to form a scalable post‑Moore computing fabric.
+
+### 1. Photonic Logic Layer
+This layer performs high‑speed logic operations using integrated photonic components.
+
+- **MZI‑based AND/XOR gates**  
+- **Interference‑driven switching**  
+- **Low‑loss waveguides**  
+- **Thermal noise margin optimization**
+
+This layer provides the fast, low‑latency logic foundation of the system.
+
+### 2. CNT Mechanical Layer
+A nanoscale mechanical layer based on **carbon nanotube (CNT) optical pulling**.
+
+- CNT displacement under optical force  
+- Mechanical switching behavior  
+- Nonlocal conductivity modeling  
+- Frequency‑dependent motion response
+
+This layer enables future hybrid logic and self‑assembly concepts.
+
+### 3. Hybrid Integration Layer
+This layer connects the photonic logic with CNT‑based mechanical effects.
+
+- Optical field → CNT force coupling  
+- Mechanical state → photonic modulation  
+- Hybrid logic gate concepts  
+- Stability and noise propagation analysis
+
+### 4. Array & Scaling Layer
+Defines how individual gates scale into larger computing fabrics.
+
+- 2×2 optical logic array  
+- Interference and crosstalk evaluation  
+- Phase noise and thermal drift analysis  
+- Blueprint for 3D stacking
+
+### 5. 3D Stacked Architecture
+A multi‑layer architecture for high‑density integration.
+
+- Photonic layer (logic)  
+- CNT layer (mechanical switching)  
+- Control layer (electrical/thermal management)  
+- Vertical interconnects and isolation strategies
+
+This enables future large‑scale Light Carpet processors.
+
+---
+
+This architecture provides a modular, scalable foundation for hybrid photonic–mechanical computing systems.
